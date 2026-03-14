@@ -98,6 +98,7 @@ figma-clone/
   |- liveblocks.config.ts
   |- netlify.toml
   |- next.config.mjs
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tailwind.config.ts
