@@ -40,7 +40,7 @@ export const siteConfig: Metadata = {
     "css",
   ] as Array<string>,
   authors: {
-    name: "Koradiya Nand",
+    name: "Koradi Nand",
     url: "https://github.com/NandCode24",
   },
 } as const;
