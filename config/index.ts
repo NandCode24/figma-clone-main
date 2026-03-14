@@ -40,11 +40,11 @@ export const siteConfig: Metadata = {
     "css",
   ] as Array<string>,
   authors: {
-    name: "Sanidhya Kumar Verma",
-    url: "https://github.com/sanidhyy",
+    name: "Koradiya Nand",
+    url: "https://github.com/NandCode24",
   },
 } as const;
 
 export const links = {
-  sourceCode: "https://github.com/sanidhyy/figma-clone",
+  sourceCode: "https://github.com/NandCode24/figma-clone-main",
 } as const;
